@@ -87,4 +87,4 @@ We may update this Privacy Policy when the app changes or when platform requirem
 
 For privacy questions or data requests, contact:
 
-**YOUR_EMAIL_HERE**
+valyoapp@gmail.com
